@@ -1,0 +1,21 @@
+# Build outputs & native binaries
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.dll
+*.exe
+*.zip
+
+# Runtime logs & dumps
+*.log
+*.dmp
+*.flag
+LESSONS.md
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/
